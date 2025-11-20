@@ -1,0 +1,56 @@
+/* ... (Giữ nguyên code MSSV.css cũ) ... */
+body {
+  background-color: #f8f9fa;
+}
+
+footer {
+  font-size: 0.95rem;
+  background-color: #212529;
+  color: #f8f9fa;
+}
+
+.navbar .nav-link.active {
+  color: #ffc107 !important;
+  font-weight: 600;
+}
+
+.card img {
+  height: 150px;
+  object-fit: cover;
+  transition: filter 0.5s ease; 
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-body h6 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.card-body i {
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s;
+}
+
+.card-body i:hover {
+  transform: scale(1.2);
+}
+
+/* Thêm style cho validation nếu cần tùy chỉnh */
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+.invalid-feedback {
+    display: none;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.875em;
+    color: #dc3545;
+}
+.form-control.is-invalid + .invalid-feedback {
+    display: block;
+}

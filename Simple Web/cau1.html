@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MSSV - Họ tên</title>
+
+  <!-- Bootstrap nội bộ -->
+  <link rel="stylesheet" href="vendor/bootstrap-5.2.0-beta1-dist/css/bootstrap.min.css">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- CSS riêng -->
+  <link rel="stylesheet" href="MSSV.css">
+</head>
+<body>
+  <!-- Thanh menu -->
+  <nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-images"></i> Bài thi cuối kỳ môn Web 1
+      </a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="cau1.html">Câu 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="cau2.html">Câu 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="cau3.html">Câu 3</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-4 page-cau1">
+    <!-- Tiêu đề và nút -->
+    <div class="text-center mb-4">
+      <h3 class="fw-bold mb-3">Chào mừng đến với trang Web1 của MSSV - Họ tên</h3>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#addModal">
+          <i class="bi bi-plus-circle"></i> Thêm hình mới
+        </button>
+        <button class="btn btn-outline-danger" id="btn-default">
+          <i class="bi bi-arrow-repeat"></i> Hiển thị danh sách mặc định
+        </button>
+      </div>
+    </div>
+
+    <!-- Khu vực hiển thị ảnh -->
+    <div class="row g-3 image-container"></div>
+  </div>
+
+  <!-- Modal Thêm hình -->
+  <div class="modal fade" id="addModal" tabindex="-1" aria-labelledby="addModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="addModalLabel">Thêm hình mới</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <form id="addImageForm">
+            <div class="mb-3">
+              <label for="imgUrl" class="form-label">Đường dẫn hình ảnh</label>
+              <input type="text" id="imgUrl" class="form-control" placeholder="images/tenhinh.png" required>
+            </div>
+            <div class="mb-3">
+              <label for="author" class="form-label">Tên tác giả</label>
+              <input type="text" id="author" class="form-control" placeholder="Author" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Thêm</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🆕 Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <p class="mb-1">• MSSV - Họ tên</p>
+    <p class="mb-1">• Project Link: Liên kết đến Project đã được triển khai trên Host thực tế</p>
+    <p class="mb-0">• Mo ta Project: ghi rõ đã hoàn thành các video từ số mấy đến số mấy theo video hướng dẫn của Project môn học</p>
+    <p class="mb-0">• Lưu ý: Bài làm không có thông tin Project hoặc Link Project không hoạt động, điểm Project sẽ là 0 điểm.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="vendor/bootstrap-5.2.0-beta1-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="MSSV.js"></script>
+</body>
+</html>
